@@ -1,0 +1,14 @@
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/bin/Debug/net10.0-windows/Lam6_izvp
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/bin/Debug/net10.0-windows/Lam6_izvp.deps.json
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/bin/Debug/net10.0-windows/Lam6_izvp.runtimeconfig.json
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/bin/Debug/net10.0-windows/Lam6_izvp.dll
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/bin/Debug/net10.0-windows/Lam6_izvp.pdb
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/Lam6_izvp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/Lam6_izvp.AssemblyInfoInputs.cache
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/Lam6_izvp.AssemblyInfo.cs
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/Lam6_izvp.csproj.CoreCompileInputs.cache
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/Lam6_izvp.dll
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/refint/Lam6_izvp.dll
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/Lam6_izvp.pdb
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/Lam6_izvp.genruntimeconfig.cache
+/Users/dimagordeev/Солнышко/Lam6_izvp/Lam6_izvp/obj/Debug/net10.0-windows/ref/Lam6_izvp.dll

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="Lam6_izvp/App.axaml" value="Lam6_izvp/Lam6_izvp.csproj" />
+        <entry key="Lam6_izvp/MainWindow.axaml" value="Lam6_izvp/Lam6_izvp.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

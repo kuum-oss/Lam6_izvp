@@ -1,0 +1,55 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Lam6_izvp.MainWindow"
+        Title="Лабораторна робота (Mac Optimized)"
+        Width="600" Height="450"
+        WindowStartupLocation="CenterScreen">
+    <TabControl x:Name="MainTabControl">
+        <!-- Вкладка 1: Анкета -->
+        <TabItem Header="Анкета (RadioButton &amp; ComboBox)">
+            <StackPanel Margin="20" Spacing="15">
+                <HeaderedContentControl Header="Виберіть рівень складності">
+                    <StackPanel Spacing="5">
+                        <RadioButton x:Name="rbEasy" Content="Легкий" IsChecked="True" GroupName="Diff"/>
+                        <RadioButton x:Name="rbMedium" Content="Середній" GroupName="Diff"/>
+                        <RadioButton x:Name="rbHard" Content="Важкий" GroupName="Diff"/>
+                    </StackPanel>
+                </HeaderedContentControl>
+                <ComboBox x:Name="comboBoxThemes" Width="250">
+                    <ComboBoxItem Content="Програмування на C#"/>
+                    <ComboBoxItem Content="Avalonia UI (Mac Optimized)"/>
+                    <ComboBoxItem Content="Обробка подій"/>
+                    <ComboBoxItem Content="Робота з колекціями"/>
+                </ComboBox>
+                <Button Content="Далі" Click="OnNextClick" Width="100"/>
+            </StackPanel>
+        </TabItem>
+
+        <!-- Вкладка 2: Налаштування -->
+        <TabItem Header="Налаштування (CheckBox &amp; PictureBox)">
+            <Grid ColumnDefinitions="*,*" Margin="20">
+                <StackPanel Spacing="10">
+                    <CheckBox x:Name="cbShowImage" Content="Показати ілюстрацію" IsCheckedChanged="OnCheckChanged"/>
+                    <CheckBox x:Name="cbOption2" Content="Додаткова опція"/>
+                    <CheckBox x:Name="cbThreeState" Content="Важливість (3 стани)" 
+                              IsThreeState="True" IsCheckedChanged="OnCheckChanged"/>
+                    <Button Content="До результатів" Click="OnNextClick" Margin="0,20,0,0"/>
+                </StackPanel>
+                <Border Grid.Column="1" BorderBrush="Gray" BorderThickness="1" Margin="10">
+                    <Panel x:Name="ImgPlaceholder">
+                        <TextBlock Text="PictureBox (Zoom)" VerticalAlignment="Center" HorizontalAlignment="Center" IsVisible="True"/>
+                        <Image x:Name="MainImage" Stretch="Uniform"/>
+                    </Panel>
+                </Border>
+            </Grid>
+        </TabItem>
+
+        <!-- Вкладка 3: Результат -->
+        <TabItem Header="Результат">
+            <StackPanel Margin="20" Spacing="20" VerticalAlignment="Center">
+                <TextBlock x:Name="lblResult" Text="Тут буде ваш результат" TextAlignment="Center" FontSize="16" TextWrapping="Wrap"/>
+                <Button Content="Зібрати всі дані" Click="OnShowResult" HorizontalAlignment="Center" Padding="20,10"/>
+            </StackPanel>
+        </TabItem>
+    </TabControl>
+</Window>
